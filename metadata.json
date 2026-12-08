@@ -1,0 +1,6 @@
+{
+  "name": "Restaurante Manjericão",
+  "description": "Gastronomia caseira com buffet na Zona Sul de Porto Alegre. Comida de verdade, feita para você se sentir em casa, em Ipanema — Porto Alegre, RS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
